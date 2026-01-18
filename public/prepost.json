@@ -1,0 +1,370 @@
+{
+  "navigation": {
+    "icon": "BarChart3",
+    "label": "Resultados",
+    "href": "/resultados"
+  },
+  "jugadores": [
+    {
+      "codigo": "0184",
+      "nombre": "Alejandro Gallo",
+      "evaluacion_inicial": {
+        "atencion": 11,
+        "memoria": 11,
+        "reaccion": 9
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 14,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 2,
+        "memoria": 3,
+        "reaccion": 1
+      }
+    },
+    {
+      "codigo": "1031",
+      "nombre": "Antonio Sanchez",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 6
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 13,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 1,
+        "reaccion": 4
+      }
+    },
+    {
+      "codigo": "1329",
+      "nombre": "Carmen Chicaiza",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 10
+      },
+      "evaluacion_final": {
+        "atencion": 16,
+        "memoria": 13,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 3,
+        "memoria": 1,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "1569",
+      "nombre": "Carmen Lopez",
+      "evaluacion_inicial": {
+        "atencion": 12,
+        "memoria": 14,
+        "reaccion": 9
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 13,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 1,
+        "memoria": -1,
+        "reaccion": 1
+      }
+    },
+    {
+      "codigo": "1812",
+      "nombre": "César Muñoz",
+      "evaluacion_inicial": {
+        "atencion": 14,
+        "memoria": 14,
+        "reaccion": 10
+      },
+      "evaluacion_final": {
+        "atencion": 14,
+        "memoria": 14,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "2436",
+      "nombre": "Digna Chacón",
+      "evaluacion_inicial": {
+        "atencion": 15,
+        "memoria": 14,
+        "reaccion": 10
+      },
+      "evaluacion_final": {
+        "atencion": 14,
+        "memoria": 14,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": -1,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "2532",
+      "nombre": "Francisco Perez",
+      "evaluacion_inicial": {
+        "atencion": 12,
+        "memoria": 10,
+        "reaccion": 8
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 10,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 1,
+        "memoria": 0,
+        "reaccion": 2
+      }
+    },
+    {
+      "codigo": "2850",
+      "nombre": "Gabriel Freire",
+      "evaluacion_inicial": {
+        "atencion": 14,
+        "memoria": 11,
+        "reaccion": 10
+      },
+      "evaluacion_final": {
+        "atencion": 14,
+        "memoria": 12,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 1,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "3201",
+      "nombre": "Isabel Garcia",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 7
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 7
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "4005",
+      "nombre": "Isabel Vizuete",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 11,
+        "reaccion": 10
+      },
+      "evaluacion_final": {
+        "atencion": 15,
+        "memoria": 15,
+        "reaccion": 9
+      },
+      "mejora": {
+        "atencion": 2,
+        "memoria": 4,
+        "reaccion": -1
+      }
+    },
+    {
+      "codigo": "5413",
+      "nombre": "José Rodriguez",
+      "evaluacion_inicial": {
+        "atencion": 12,
+        "memoria": 7,
+        "reaccion": 9
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 7,
+        "reaccion": 9
+      },
+      "mejora": {
+        "atencion": 1,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "5660",
+      "nombre": "Juan Martinez",
+      "evaluacion_inicial": {
+        "atencion": 12,
+        "memoria": 11,
+        "reaccion": 8
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 11,
+        "reaccion": 8
+      },
+      "mejora": {
+        "atencion": 1,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "7649",
+      "nombre": "Luis Zambrano",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 14,
+        "reaccion": 9
+      },
+      "evaluacion_final": {
+        "atencion": 16,
+        "memoria": 15,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 3,
+        "memoria": 1,
+        "reaccion": 1
+      }
+    },
+    {
+      "codigo": "8187",
+      "nombre": "Manuel Torres",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 13,
+        "reaccion": 10
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 13,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "8434",
+      "nombre": "María Chacón",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 14,
+        "reaccion": 9
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 14,
+        "reaccion": 9
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "8872",
+      "nombre": "María Gonzales",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 7
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 7
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "9377",
+      "nombre": "María Guanoluisa",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 7
+      },
+      "evaluacion_final": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 7
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "9733",
+      "nombre": "Ramón Caiza",
+      "evaluacion_inicial": {
+        "atencion": 13,
+        "memoria": 12,
+        "reaccion": 9
+      },
+      "evaluacion_final": {
+        "atencion": 14,
+        "memoria": 12,
+        "reaccion": 9
+      },
+      "mejora": {
+        "atencion": 1,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    },
+    {
+      "codigo": "1393",
+      "nombre": "Teresa Romero",
+      "evaluacion_inicial": {
+        "atencion": 14,
+        "memoria": 14,
+        "reaccion": 10
+      },
+      "evaluacion_final": {
+        "atencion": 14,
+        "memoria": 14,
+        "reaccion": 10
+      },
+      "mejora": {
+        "atencion": 0,
+        "memoria": 0,
+        "reaccion": 0
+      }
+    }
+  ]
+}
